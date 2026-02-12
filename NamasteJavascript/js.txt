@@ -1,0 +1,15 @@
+Everything in js happens inside an Execution context
+
+variable Environment         Thread of Execeution
+MEMORY                            CODE
+Key:value                         { }  one thread at a time line by line
+A : 10
+fn : {}
+
+
+Js is Synchronous single-threaded language
+means one command at a time, it goes to next line current command executed
+
+
+Hoisting accesing fns and varibles even before inialisation
+
